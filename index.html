@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>跳转中</title>
+    <style>
+        body {
+            margin: 0;
+            background: #fff;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: system-ui;
+        }
+        .tip {
+            display: none;
+            font-size: 16px;
+        }
+        a {
+            color: #0066ff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="tip">
+        跳转失败，请<a href="https://tanstudio.me">点击此处前往 tanstudio.me</a>
+    </div>
+
+    <script>
+        // 立即执行跳转
+        window.location.href = "https://tanstudio.me";
+        // 10秒后显示提示文字
+        setTimeout(() => {
+            document.querySelector('.tip').style.display = 'block';
+        }, 10000);
+    </script>
+</body>
+</html>
